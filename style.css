@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:90%;
+    max-width:600px;
+    text-align:center;
+}
+
+.container h1{
+    color:white;
+    margin-bottom:20px;
+}
+
+.testimonial-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:0.5s;
+}
+
+.testimonial-card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+#message{
+    font-size:18px;
+    color:#444;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+#name{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.rating{
+    color:gold;
+    font-size:24px;
+}
+
+.buttons{
+    margin-top:20px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    background:#fff;
+    color:#333;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    margin:5px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#333;
+    color:white;
+}

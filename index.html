@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Testimonial Carousel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>What Our Customers Say</h1>
+
+  <div class="testimonial-card">
+    <!-- Photo goes here -->
+    <img id="image" src="" alt="Customer photo" width="100" style="border-radius:50%">
+
+    <!-- Message -->
+    <p id="message"></p>
+
+    <!-- Name -->
+    <h3 id="name"></h3>
+
+    <!-- Rating -->
+    <div id="rating" class="rating"></div>
+  </div>
+
+  <!-- Navigation buttons -->
+  <button onclick="prevTestimonial()">Previous</button>
+  <button onclick="nextTestimonial()">Next</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
